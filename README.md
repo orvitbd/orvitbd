@@ -8,7 +8,7 @@
 
 **সুন্দর ডিজাইন, সহজ ব্যবহার, বাস্তব সমস্যার সমাধান — এই তিনেই আমার কাজ।**
 
-[![Website](https://img.shields.io/badge/🌐_Website-orvit.cyou-0F766E?style=for-the-badge)](https://orvit.cyou)
+[![Website](https://img.shields.io/badge/🌐_Website-bloodlink.bond-0F766E?style=for-the-badge)](https://bloodlink.bond)
 [![Email](https://img.shields.io/badge/📧_Email-rian.ahammad.b@gmail.com-102A43?style=for-the-badge)](mailto:rian.ahammad.b@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-orvitbd-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orvitbd)
 
@@ -18,7 +18,7 @@
 
 ## 🚀 আমার প্রজেক্টসমূহ
 
-### 🩸 [BloodLink](https://orvit.cyou) — Every Drop Connects Lives
+### 🩸 [BloodLink](https://bloodlink.bond) — Every Drop Connects Lives
 বাংলাদেশের রক্তদান প্ল্যাটফর্ম। জরুরি মুহূর্তে রক্ত খোঁজা যেন আর অসহায় ছোটাছুটি না হয় — যাচাইকৃত রক্তদাতা আর রক্তপ্রয়োজনী মানুষকে একই জায়গায় যুক্ত করাই এই ওয়েবসাইটের কাজ।
 
 - ✅ যাচাইকৃত ও উপলব্ধ দাতা খোঁজা (রক্তের গ্রুপ + জেলা অনুযায়ী)
